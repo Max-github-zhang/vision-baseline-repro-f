@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.npz
+predictions.csv
+eval_result.json
+model.npz
+.run_markers/
+.venv/
+outputs/
+data/

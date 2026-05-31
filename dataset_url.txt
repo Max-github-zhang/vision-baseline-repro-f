@@ -1,0 +1,2 @@
+# Dataset download URL for this reproduction package.
+https://github.com/Max-github-zhang/baseline-reproduction-data/releases/download/v1/vision-data-v3.zip
